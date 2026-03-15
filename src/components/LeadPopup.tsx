@@ -10,7 +10,6 @@ const LeadPopup = () => {
     email: "",
     phone: "",
     businessName: "",
-    service: "",
   });
 
   useEffect(() => {
@@ -94,17 +93,6 @@ const LeadPopup = () => {
             onChange={(e) => setFormData({ ...formData, businessName: e.target.value })}
             className="w-full bg-background border border-border rounded-sm px-4 py-3 font-body text-foreground placeholder:text-muted-foreground/50 focus:border-secondary/50 focus:outline-none transition-colors"
           />
-          <select
-            value={formData.service}
-            onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-            className="w-full bg-background border border-border rounded-sm px-4 py-3 font-body text-foreground focus:border-secondary/50 focus:outline-none transition-colors"
-          >
-            <option value="">What do you need?</option>
-            <option value="website">Website</option>
-            <option value="seo">SEO</option>
-            <option value="digital-marketing">Digital Marketing</option>
-            <option value="full-system">Full Marketing System</option>
-          </select>
           <button type="submit" className="btn-premium w-full text-center">
             Get My Free Audit
           </button>
