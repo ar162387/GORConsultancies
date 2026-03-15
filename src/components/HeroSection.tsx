@@ -30,7 +30,7 @@ const HeroSection = () => {
           className="font-body text-lg md:text-xl text-primary-foreground/70 max-w-2xl mx-auto mb-12 leading-relaxed animate-fade-in"
           style={{ animationDelay: "0.8s", animationFillMode: "both" }}
         >
-          We architect bespoke growth systems for your business ready to dominate their market.
+          We architect bespoke growth systems for businesses ready to dominate their market.
           Private strategy. Proven frameworks. Transformational results.
         </p>
 
