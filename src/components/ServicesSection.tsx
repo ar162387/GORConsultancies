@@ -43,7 +43,7 @@ const ServicesSection = () => {
     <section id="services" className="section-padding bg-card relative">
       <a
         href="#contact"
-        className="absolute top-8 right-6 text-xs font-heading font-semibold uppercase tracking-wider text-primary bg-primary/10 hover:bg-primary/20 border border-primary/30 hover:border-primary/50 rounded-sm px-3 py-1.5 transition-colors"
+        className="absolute top-8 right-6 btn-premium text-xs"
       >
         Book a Call
       </a>

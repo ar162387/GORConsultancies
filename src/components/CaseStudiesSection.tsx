@@ -34,7 +34,7 @@ const CaseStudiesSection = () => {
     <section id="results" className="section-padding gradient-navy relative">
       <a
         href="#contact"
-        className="absolute top-8 right-6 text-xs font-heading font-semibold uppercase tracking-wider text-secondary hover:text-secondary/80 border border-secondary/50 hover:border-secondary rounded-sm px-3 py-1.5 transition-colors"
+        className="absolute top-8 right-6 btn-premium text-xs"
       >
         Book a Call
       </a>
