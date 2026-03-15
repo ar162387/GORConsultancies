@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 220 26% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 26% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 26% 14%;
+    --primary: 222 78% 11%;
+    --primary-foreground: 37 45% 65%;
+    --secondary: 37 45% 65%;
+    --secondary-foreground: 222 78% 11%;
+    --muted: 40 20% 94%;
+    --muted-foreground: 220 13% 40%;
+    --accent: 37 45% 65%;
+    --accent-foreground: 222 78% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: 37 45% 65%;
+    --radius: 0.5rem;
+
+    --navy: 222 78% 11%;
+    --gold: 37 45% 65%;
+    --charcoal: 220 26% 14%;
+    --ivory: 40 33% 97%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .gradient-gold {
+    background: linear-gradient(135deg, hsl(37 45% 65%), hsl(37 60% 55%), hsl(37 45% 65%));
+  }
+  .gradient-navy {
+    background: linear-gradient(135deg, hsl(222 78% 11%), hsl(222 60% 20%));
+  }
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(37 60% 60%), hsl(37 45% 50%), hsl(37 60% 65%));
+  }
+  .btn-premium {
+    @apply font-heading font-semibold uppercase tracking-wider px-8 py-4 rounded-sm text-sm transition-all duration-500 ease-out;
+    background: linear-gradient(135deg, hsl(37 45% 65%), hsl(37 60% 55%), hsl(37 45% 65%));
+    background-size: 200% 200%;
+    color: hsl(222 78% 11%);
+    box-shadow: 0 0 20px hsla(37, 45%, 65%, 0.3);
+    animation: shimmer 3s ease-in-out infinite;
+  }
+  .btn-premium:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px hsla(37, 45%, 65%, 0.5);
+    background-size: 200% 200%;
+  }
+  .btn-outline-premium {
+    @apply font-heading font-semibold uppercase tracking-wider px-8 py-4 rounded-sm text-sm transition-all duration-300;
+    border: 1.5px solid hsl(37 45% 65%);
+    color: hsl(37 45% 65%);
+  }
+  .btn-outline-premium:hover {
+    background: hsl(37 45% 65%);
+    color: hsl(222 78% 11%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px hsla(37, 45%, 65%, 0.3);
+  }
+  .gold-divider {
+    @apply w-16 h-0.5 mx-auto;
+    background: linear-gradient(90deg, transparent, hsl(37 45% 65%), transparent);
+  }
+  .section-padding {
+    @apply py-24 md:py-32 px-6;
+  }
+}
+
+@keyframes shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
