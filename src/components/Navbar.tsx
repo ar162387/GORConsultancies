@@ -30,7 +30,7 @@ const Navbar = () => {
           <span className="font-heading text-2xl font-bold tracking-wider text-gradient-gold">
             GOR
           </span>
-          <span className="hidden sm:inline font-heading text-sm font-medium tracking-[0.3em] uppercase text-primary-foreground/80">
+          <span className="font-heading text-sm font-medium tracking-[0.2em] sm:tracking-[0.3em] uppercase text-primary-foreground/80">
             Consultancies
           </span>
         </a>
